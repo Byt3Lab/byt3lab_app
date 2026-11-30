@@ -24,7 +24,10 @@
                            'Fournir aux entreprises les infrastructures numériques et les services managés nécessaires pour héberger, exploiter et sécuriser leurs applications et leurs données.' }}
                     </p>
                     <div class="d-flex flex-wrap gap-3 mt-4">
-                        <a href="{{ site_prefix }}/contact/?pole=web-services" class="b-btn b-btn--lg b-btn--primary" style="background: #0d9488; border-color: #0d9488;">
+                        <a href="https://bws.byt3lab.com" target="_blank" rel="noopener noreferrer" class="b-btn b-btn--lg b-btn--primary" style="background: #0d9488; border-color: #0d9488;">
+                            {{ 'Access Byt3Lab Cloud' if is_en else 'Accéder à Byt3Lab Cloud' }} &nearr;
+                        </a>
+                        <a href="{{ site_prefix }}/contact/?pole=web-services" class="b-btn b-btn--lg b-btn--ghost">
                             {{ 'Request hosting or managed services' if is_en else 'Souscrire ou demander un devis' }} &rarr;
                         </a>
                     </div>
@@ -90,9 +93,14 @@
                             <li>{{ 'Automated backup, restoration testing & proactive maintenance' if is_en else 'Stockage, sauvegarde automatisée & maintenance préventive' }}</li>
                             <li>{{ '24/7 monitoring & managed IT operations (infogérance)' if is_en else 'Infogérance applicative & services d\'infrastructure managée' }}</li>
                         </ul>
-                        <a href="{{ site_prefix }}/contact/?pole=web-services&need=H%C3%A9bergement%20%26%20Infog%C3%A9rance" class="b-btn b-btn--sm b-btn--primary" style="background: #0d9488; border-color: #0d9488;">
-                            {{ 'Subscribe / Request quote' if is_en else 'Souscrire / Demander un devis' }} &rarr;
-                        </a>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="https://bws.byt3lab.com" target="_blank" rel="noopener noreferrer" class="b-btn b-btn--sm b-btn--primary" style="background: #0d9488; border-color: #0d9488;">
+                                {{ 'Open Byt3Lab Cloud' if is_en else 'Ouvrir Byt3Lab Cloud' }} &nearr;
+                            </a>
+                            <a href="{{ site_prefix }}/contact/?pole=web-services&need=H%C3%A9bergement%20%26%20Infog%C3%A9rance" class="b-btn b-btn--sm b-btn--secondary">
+                                {{ 'Subscribe / Request quote' if is_en else 'Souscrire / Demander un devis' }} &rarr;
+                            </a>
+                        </div>
                     </div>
                 </div>
 

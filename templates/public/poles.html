@@ -66,9 +66,14 @@
                         <li>{{ 'VPS, dedicated servers & system administration' if is_en else 'Serveurs VPS, dédiés & administration système' }}</li>
                         <li>{{ 'Monitoring, backup & security maintenance' if is_en else 'Sauvegarde, supervision & infogérance' }}</li>
                     </ul>
-                    <a href="{{ site_prefix }}/poles/web-services/" class="b-pole-card__link">
-                        {{ 'Open Web Services' if is_en else 'Explorer Web Services' }} &rarr;
-                    </a>
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                        <a href="{{ site_prefix }}/poles/web-services/" class="b-pole-card__link">
+                            {{ 'Open Web Services' if is_en else 'Explorer Web Services' }} &rarr;
+                        </a>
+                        <a href="https://bws.byt3lab.com" target="_blank" rel="noopener noreferrer" class="b-pole-card__link">
+                            bws.byt3lab.com &nearr;
+                        </a>
+                    </div>
                 </div>
             </div>
 
